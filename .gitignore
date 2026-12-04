@@ -1,0 +1,47 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+application/config/database.php
+**/application/config/database.php
+
+# Logs & cache
+**/application/logs/*
+!**/application/logs/index.html
+!**/application/logs/.htaccess
+**/application/cache/*
+!**/application/cache/index.html
+!**/application/cache/.htaccess
+
+# Temporary / backup
+*.log
+*.tmp
+*.bak
+*.old
+*.zip
+*.rar
+*backup*.sql
+*_sebelum_reset.sql
+
+# Local restore helpers
+*.bat
+
+# Composer (if added later)
+/vendor/
+
+# Uploaded user content (keep folder)
+**/uploads/*
+!**/uploads/.gitkeep
